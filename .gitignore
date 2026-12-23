@@ -37,6 +37,4 @@ dist/
 /demo-programs/ThumbUp.exe
 
 # 自动导出的验收记录和版本对比，保留有固定名称的文档与示例数据
-/results/prj_*_[0-9]*-[0-9]*.md
-/results/prj_*_events_*.csv
-/results/prj_*_compare_*.json
+/results
